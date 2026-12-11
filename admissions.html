@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuition &amp; Financial Aid | Craig University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero-bg" src="assets/commencement.jpeg" alt="Craig University Commencement">
+      <div class="container">
+        <div class="eyebrow" style="color:#d9b45a">2026–2027 Academic Year</div>
+        <h1>Tuition, Costs &amp; Financial Aid</h1>
+        <p>Transparent annual billing, merit awards, and an interactive Net Price Calculator—plus instant admission via the Craig Common App.</p>
+      </div>
+    </section>
+
+    <section class="band" id="tuition">
+      <div class="container">
+        <div class="split" style="align-items:start">
+          <div>
+            <h2>Itemized Tuition &amp; Costs</h2>
+            <p>We believe families deserve complete clarity on what they are paying for Salamander Gambling, Butter Knives, and world-class Bobology instruction.</p>
+            <table>
+              <thead><tr><th>Fee / Expense Category</th><th>Annual Amount</th></tr></thead>
+              <tbody id="tuition-body"></tbody>
+            </table>
+          </div>
+
+          <div id="calculator" style="background:var(--cream);padding:28px;border:1px solid var(--line)">
+            <div class="eyebrow">Interactive Estimator</div>
+            <h2 style="margin-top:0">Net Price Calculator</h2>
+            <p style="font-size:14.5px;color:#52606d">Toggle applicable scholarships, grants, and residency options:</p>
+            <label class="check-row"><input type="checkbox" data-calc="-5000"> Alumni Scholar Award (&minus;$5,000)</label>
+            <label class="check-row"><input type="checkbox" data-calc="-3500"> Bobology &amp; Wumbology Merit Grant (&minus;$3,500)</label>
+            <label class="check-row"><input type="checkbox" data-calc="-13630"> Commuter Student (Waive Room &amp; Board: &minus;$13,630)</label>
+            <label class="check-row"><input type="checkbox" data-calc="2168"> Add University Health Insurance (+$2,168)</label>
+            <label class="check-row"><input type="checkbox" data-calc="450"> Campus Pegasus Stable Fee (+$450)</label>
+
+            <div class="calc-bar">
+              <span>Estimated Annual Billed Cost:</span>
+              <b id="calc-out">$54,496</b>
+            </div>
+            <p style="margin:18px 0 0"><a class="btn btn-gold" href="commonapp.html" style="width:100%;text-align:center">Launch Craig Common App &rarr;</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

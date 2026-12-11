@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Craig Common App | Craig University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero-bg" src="assets/campus-quad.jpg" alt="Craig University Quad">
+      <div class="container">
+        <div class="eyebrow" style="color:#d9b45a">Class of 2031 · Online Application</div>
+        <h1>The Craig Common Application</h1>
+        <p>Complete our streamlined five-step application for an instant admission decision and residence hall assignment.</p>
+      </div>
+    </section>
+
+    <section class="band band-cream">
+      <div class="container">
+        <div class="commonapp-shell">
+          <div class="ca-tabs" role="tablist">
+            <button type="button" class="ca-tab active" data-step="1">1. Profile</button>
+            <button type="button" class="ca-tab" data-step="2">2. Academics</button>
+            <button type="button" class="ca-tab" data-step="3">3. Activities</button>
+            <button type="button" class="ca-tab" data-step="4">4. Craig Essay</button>
+            <button type="button" class="ca-tab" data-step="5">5. Submit</button>
+          </div>
+
+          <form id="commonapp-form">
+            <div class="ca-panel" data-step="1">
+              <h2 style="margin-top:0">Applicant Profile</h2>
+              <label for="ca-name">Legal Full Name</label>
+              <input type="text" id="ca-name" placeholder="Alex Applicant" required>
+              <label for="ca-campus">Preferred Campus</label>
+              <select id="ca-campus">
+                <option>Chagrin Falls, Ohio (Main Campus)</option>
+                <option>Palo Alto, California (Innovation Hub)</option>
+                <option>Dubai, UAE (Global Center)</option>
+              </select>
+              <label for="ca-email">Email Address (never stored)</label>
+              <input type="email" id="ca-email" placeholder="alex@example.com">
+              <p style="margin-top:22px"><button type="button" class="btn" data-next="2">Continue to Academics &rarr;</button></p>
+            </div>
+
+            <div class="ca-panel" data-step="2" hidden>
+              <h2 style="margin-top:0">Academic Interests</h2>
+              <label for="ca-major">Intended Major</label>
+              <select id="ca-major"></select>
+              <label for="ca-gpa">Self-Reported GPA (0.0 – 5.0, or vibes-based)</label>
+              <input type="number" id="ca-gpa" step="0.01" value="3.85">
+              <p style="margin-top:22px"><button type="button" class="btn" data-next="3">Continue to Activities &rarr;</button></p>
+            </div>
+
+            <div class="ca-panel" data-step="3" hidden>
+              <h2 style="margin-top:0">Extracurriculars &amp; Declarations</h2>
+              <label class="check-row"><input type="checkbox" checked> I have never legally been a salamander.</label>
+              <label class="check-row"><input type="checkbox"> I agree to wear a wrist strap during all Wii Art studio hours.</label>
+              <label class="check-row"><input type="checkbox"> I am prepared to scream on the South Lawn on Tuesdays, weather permitting.</label>
+              <label class="check-row"><input type="checkbox"> I can confidently explain what Bobology is at Thanksgiving.</label>
+              <p style="margin-top:22px"><button type="button" class="btn" data-next="4">Continue to Essay &rarr;</button></p>
+            </div>
+
+            <div class="ca-panel" data-step="4" hidden>
+              <h2 style="margin-top:0">The Craig Supplement Essay</h2>
+              <label for="ca-essay">Prompt: Tell us why Craig, or describe a butter knife that changed your life. (1–3 sentences)</label>
+              <textarea id="ca-essay" rows="4" placeholder="Ever since I heard about Pegasus-1 logging 10,000 squirrel-free miles on the quad, I knew Chagrin Falls was my destiny."></textarea>
+              <p style="margin-top:22px"><button type="button" class="btn" data-next="5">Review &amp; Submit &rarr;</button></p>
+            </div>
+
+            <div class="ca-panel" data-step="5" hidden>
+              <h2 style="margin-top:0">Review &amp; Instant Decision</h2>
+              <p>By clicking below, you confirm that your application details are ready for immediate review by the Craig University Office of Admission.</p>
+              <button type="submit" class="btn btn-gold">Submit Craig Common Application</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="letter" style="max-width:820px;margin:28px auto 0" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

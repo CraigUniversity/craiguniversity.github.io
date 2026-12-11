@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academics &amp; Bobology | Craig University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero-bg" src="assets/hero-student-library.jpg" alt="Craig University student in Founders Library">
+      <div class="container">
+        <div class="eyebrow" style="color:#d9b45a">Seven Colleges &amp; Schools</div>
+        <h1>Academics &amp; Course Catalog</h1>
+        <p>Over 60 undergraduate majors, graduate programs, and the world’s premier Department of Bobology.</p>
+      </div>
+    </section>
+
+    <nav class="subnav-bar" aria-label="Academics Sections">
+      <div class="subnav-inner">
+        <a href="#bobology">What is Bobology?</a>
+        <a href="#catalog">Interactive Major Catalog</a>
+        <a href="#graduate">The Graduate School</a>
+        <a href="#research">Bro Autonomous Lab</a>
+      </div>
+    </nav>
+
+    <section class="band band-cream" id="bobology">
+      <div class="container" id="bobology-deep-dive"></div>
+    </section>
+
+    <section class="band" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <h2>Explore Majors &amp; Colleges</h2>
+          <span style="font-size:14px;color:#52606d">Click any major to open its dedicated department page</span>
+        </div>
+
+        <div class="filter-row">
+          <input type="search" id="q" placeholder="Filter by major, keyword, or college (e.g. Bobology, Craigulus, Anime)..." aria-label="Filter academic programs">
+          <select id="college-filter" aria-label="Filter by college"></select>
+        </div>
+
+        <div id="progs"></div>
+      </div>
+    </section>
+
+    <section class="band band-cream" id="graduate">
+      <div class="container">
+        <div class="section-head">
+          <h2>The Graduate School</h2>
+          <a href="commonapp.html">Apply Online &rarr;</a>
+        </div>
+        <div id="grad-list"></div>
+      </div>
+    </section>
+
+    <section class="band" id="research">
+      <div class="container">
+        <div class="split">
+          <div class="split-media">
+            <img src="assets/hero-bro-car.jpg" alt="Craig engineering students beside autonomous vehicle Bro">
+          </div>
+          <div>
+            <div class="eyebrow">2026 Robotics &amp; AI Initiative</div>
+            <h2 style="margin-top:0">Autonomous Shuttle “Pegasus-1”</h2>
+            <p>Built by Craigineering and Craigputer Science undergraduates, our electric campus shuttle <em>Pegasus-1</em> has logged over 10,000 autonomous miles on the Chagrin Falls quad without hitting a single squirrel. Students continue to refine its vision models and polite horn etiquette.</p>
+            <p><a class="btn btn-outline-dark" href="story.html?id=pegasus-1-autonomy">Read the Full Story</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

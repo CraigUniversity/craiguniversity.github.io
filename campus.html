@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Map, Traditions &amp; Directory | Craig University</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero-bg" src="assets/hero-pegasus.jpg" alt="Bronze Pegasus statue">
+      <div class="container">
+        <div class="eyebrow" style="color:#d9b45a">145 Acres · Chagrin Falls, Ohio</div>
+        <h1>Campus Map, Traditions &amp; Directory</h1>
+        <p>Explore our illustrated Chagrin Falls campus map, read <em>The Pegasus Book</em>, and look up faculty and offices.</p>
+      </div>
+    </section>
+
+    <nav class="subnav-bar" aria-label="Campus Sections">
+      <div class="subnav-inner">
+        <a href="#map">Interactive Campus Map</a>
+        <a href="#traditions">The Pegasus Book</a>
+        <a href="#directory">Faculty &amp; Office Directory</a>
+      </div>
+    </nav>
+
+    <section class="band" id="map">
+      <div class="container">
+        <div class="section-head">
+          <h2>Interactive Chagrin Falls Campus Map</h2>
+          <span style="font-size:14px;color:#52606d">Filter by category or click any building on the map</span>
+        </div>
+
+        <div class="map-filters" id="map-filters"></div>
+
+        <div class="map-layout">
+          <div>
+            <div class="map-list" id="map-chips"></div>
+            <div class="photo-map-stage" id="photo-map-stage">
+              <img class="map-bg" src="assets/campus-map.jpg" onerror="this.onerror=null;this.src='assets/campus-quad.jpg';" alt="Aerial photograph of Craig University Chagrin Falls Campus">
+              <div id="map-pins-layer"></div>
+            </div>
+          </div>
+
+          <div class="map-panel" id="map-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-cream" id="traditions">
+      <div class="container">
+        <div class="split">
+          <div class="split-media">
+            <img src="assets/pegasus-book.jpg" alt="The Pegasus Book of Traditions">
+          </div>
+          <div>
+            <div class="eyebrow">Published Annually Since 1924</div>
+            <h2 style="margin-top:0">The Pegasus Book of Traditions</h2>
+            <div id="traditions-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <h2>Faculty &amp; Office Directory</h2>
+        </div>
+        <div class="filter-row">
+          <input type="search" id="dir-q" placeholder="Search faculty, deans, or campus offices..." aria-label="Search campus directory">
+        </div>
+        <table>
+          <thead><tr><th>Name / Office</th><th>Title</th><th>Department</th><th>Location</th></tr></thead>
+          <tbody id="directory-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
