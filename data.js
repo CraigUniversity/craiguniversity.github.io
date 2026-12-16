@@ -6,7 +6,7 @@ window.CRAIG = {
   site: {
     name: "Craig University",
     shortName: "Craig",
-    motto: "We will learn from ourselves, others, and anything possible to achieve success in life.",
+    motto: "Learn boldly, test everything, and never mistake confidence for evidence.",
     founded: 1874,
     addressLine1: "1874 Pegasus Way",
     addressLine2: "Chagrin Falls, OH 44022",
