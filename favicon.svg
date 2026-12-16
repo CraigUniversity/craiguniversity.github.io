@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 56" role="img" aria-label="Craig University crest">
-  <path d="M4 4h40v28c0 12-10 19-20 22C14 51 4 44 4 32z" fill="#102a43" stroke="#b88c28" stroke-width="3"/>
-  <path d="M12 30c4-12 12-16 24-14-6 2-8 5-9 8 4-2 7-2 9-1-5 1-8 4-9 8-5 0-10 1-15-1z" fill="#b88c28"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 76" role="img" aria-label="Craig University crest">
+  <path fill="#0f1b2d" stroke="#d9b45a" stroke-width="3" d="M5 5h54v39c0 14-12 22-27 27C17 66 5 58 5 44z"/>
+  <path fill="none" stroke="#d9b45a" stroke-width="2" d="M12 13h40v30c0 10-8 16-20 21-12-5-20-11-20-21z"/>
+  <path fill="#d9b45a" d="M30 48c-1-8 1-14 5-19l-1-8 5 4 4-6 1 9c5 1 8 4 10 8l-7 2 4 4-8 2c0 5 1 8 4 11l-8 1-2-9-2 9z"/>
 </svg>

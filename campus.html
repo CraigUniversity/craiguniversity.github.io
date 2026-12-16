@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Campus Map, Traditions &amp; Directory | Craig University</title>
+  <meta name="description" content="Explore Craig University’s north-up campus map, traditions, and directory."><meta property="og:title" content="Campus Map, Traditions & Directory | Craig University"><meta property="og:description" content="Explore Craig University’s north-up campus map, traditions, and directory.">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/crest.png" type="image/png">
   <script src="data.js"></script>
   <script src="app.js" defer></script>
 </head>
@@ -14,11 +15,11 @@
 
   <main>
     <section class="page-hero">
-      <img class="page-hero-bg" src="assets/hero-pegasus.jpg" alt="Bronze Pegasus statue">
+      <img class="page-hero-bg" src="assets/hero-main-quad.jpg" alt="Old Main clocktower and the brick Pegasus Plaza in autumn">
       <div class="container">
         <div class="eyebrow" style="color:#d9b45a">145 Acres · Chagrin Falls, Ohio</div>
         <h1>Campus Map, Traditions &amp; Directory</h1>
-        <p>Explore our illustrated Chagrin Falls campus map, read <em>The Pegasus Book</em>, and look up faculty and offices.</p>
+        <p>Find your way from Old Main to the labs, library, lawns, and fieldhouse—and see the stories behind the places Craig students actually use.</p>
       </div>
     </section>
 
@@ -34,7 +35,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Interactive Chagrin Falls Campus Map</h2>
-          <span style="font-size:14px;color:#52606d">Filter by category or click any building on the map</span>
+          <span style="font-size:14px;color:#52606d">North is up · Select a place to see its photo, hours, and purpose</span>
         </div>
 
         <div class="map-filters" id="map-filters"></div>
@@ -43,7 +44,7 @@
           <div>
             <div class="map-list" id="map-chips"></div>
             <div class="photo-map-stage" id="photo-map-stage">
-              <img class="map-bg" src="assets/campus-map.jpg" onerror="this.onerror=null;this.src='assets/campus-quad.jpg';" alt="Aerial photograph of Craig University Chagrin Falls Campus">
+              <img class="map-bg" src="assets/campus-map.jpg" alt="Aerial view of Craig University showing Old Main, residence halls, the creek, and Pegasus Field">
               <div id="map-pins-layer"></div>
             </div>
           </div>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrated north-up map of Craig University</title>
+  <desc id="desc">Old Main anchors the north, Pegasus Plaza sits at the center, Founders Library is west, Craig Hall and Robotics Bay B are east, and South Lawn and Pegasus Field are south.</desc>
+  <rect width="1000" height="620" fill="#eef1ea"/>
+  <path d="M920-30c-55 80-40 138-75 205-34 64-32 114 6 168 36 51 32 104-28 180-54 68-112 90-142 127h319V-30z" fill="#d5e5df"/>
+  <path d="M918-10c-39 84-25 131-60 200-33 65-29 113 5 164 37 56 30 113-29 184" fill="none" stroke="#9bbeb7" stroke-width="4" stroke-dasharray="12 12"/>
+  <path d="M32 114C244 138 390 112 514 126c152 17 266-6 440 12M52 506c160-70 280-79 416-45 157 38 276 22 434-48M500 24c-9 130-9 225 0 325 8 104 13 170 0 246M64 317c180-17 312-16 435 0 142 18 276 12 430-6" fill="none" stroke="#c8cbc3" stroke-width="17" stroke-linecap="round"/>
+  <path d="M32 114C244 138 390 112 514 126c152 17 266-6 440 12M52 506c160-70 280-79 416-45 157 38 276 22 434-48M500 24c-9 130-9 225 0 325 8 104 13 170 0 246M64 317c180-17 312-16 435 0 142 18 276 12 430-6" fill="none" stroke="#faf8f1" stroke-width="7" stroke-linecap="round"/>
+  <path d="M96 170h808v258H96z" fill="#e4eadc" stroke="#c5d0c4" stroke-width="2"/>
+  <path d="M114 190h772v218H114z" fill="#dfe9d7"/>
+  <ellipse cx="500" cy="315" rx="190" ry="92" fill="#c8d9ba" stroke="#adc49e" stroke-width="3"/>
+  <path d="M500 178V448M288 315h424" stroke="#b0c49f" stroke-width="3" stroke-dasharray="8 8"/>
+  <g fill="#9eb58e" opacity=".72">
+    <circle cx="150" cy="220" r="13"/><circle cx="182" cy="242" r="10"/><circle cx="235" cy="198" r="13"/><circle cx="820" cy="199" r="13"/><circle cx="858" cy="230" r="10"/><circle cx="151" cy="392" r="12"/><circle cx="196" cy="418" r="15"/><circle cx="818" cy="394" r="14"/><circle cx="866" cy="420" r="11"/>
+  </g>
+  <g fill="#b95743" stroke="#713d35" stroke-width="2">
+    <path d="M454 132h92v52h-92z"/><path d="M700 132h92v54h-92z"/><path d="M462 276h76v70h-76z"/><path d="M710 278h82v64h-82z"/><path d="M176 278h86v64h-86z"/>
+  </g>
+  <g fill="#9b735d" stroke="#674b3d" stroke-width="2"><path d="M232 470h116v40H232z"/><path d="M642 470h130v40H642z"/><path d="M270 132h104v44H270z"/><path d="M335 360h72v46h-72z"/><path d="M592 360h78v46h-78z"/></g>
+  <g fill="#f7f3e7" stroke="#8b7354" stroke-width="3"><circle cx="500" cy="256" r="37"/><path d="M474 238h52v36h-52z"/></g>
+  <g font-family="Arial, sans-serif" fill="#263a43" font-size="15" font-weight="700">
+    <text x="500" y="111" text-anchor="middle">OLD MAIN · NORTH</text><text x="746" y="119" text-anchor="middle">CRAIG HALL</text><text x="226" y="119" text-anchor="middle">GLOBAL INNOVATION</text><text x="500" y="309" text-anchor="middle">PEGASUS PLAZA</text><text x="219" y="367" text-anchor="middle">FOUNDERS LIBRARY</text><text x="751" y="369" text-anchor="middle">ROBOTICS BAY B</text><text x="371" y="425" text-anchor="middle">PEGASUS HALL</text><text x="631" y="425" text-anchor="middle">FOUNDERS LOFT</text><text x="290" y="539" text-anchor="middle">SOUTH LAWN</text><text x="707" y="539" text-anchor="middle">PEGASUS FIELD</text>
+  </g>
+  <g transform="translate(58 44)" font-family="Arial, sans-serif" fill="#0f1b2d" font-weight="700"><path d="M0 28L12 0l12 28H15v29H9V28z" fill="#0f1b2d"/><text x="12" y="75" text-anchor="middle" font-size="13">N</text></g>
+  <g transform="translate(820 575)" font-family="Arial, sans-serif" fill="#52606d" font-size="12"><path d="M0 0h92" stroke="#52606d" stroke-width="3"/><text x="46" y="19" text-anchor="middle">approx. 500 ft</text></g>
+</svg>
